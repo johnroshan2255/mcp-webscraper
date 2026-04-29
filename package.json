@@ -1,0 +1,54 @@
+{
+  "name": "mcp-webscraper",
+  "version": "0.1.0",
+  "description": "Production-ready MCP server for web scraping. Returns clean markdown, HTML, or structured JSON. Supports JS-rendered pages, batch scraping, and search-and-scrape.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "web-scraper",
+    "scraper",
+    "playwright",
+    "cheerio",
+    "markdown",
+    "claude",
+    "cursor",
+    "llm"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mcp-webscraper": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "cheerio": "^1.0.0",
+    "playwright": "^1.49.0",
+    "turndown": "^7.2.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/turndown": "^5.0.5",
+    "typescript": "^5.7.2"
+  },
+  "optionalDependencies": {},
+  "publishConfig": {
+    "access": "public"
+  }
+}
